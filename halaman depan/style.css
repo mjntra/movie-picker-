@@ -1,0 +1,293 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+:root {
+    --pink-muda: #F4E4E8;
+    --cokelat-tua: #3B282C;
+    --putih: #ffffff;
+    --pink-logo: #E24495;
+    --warna-menu: #463236;
+    --garis-menu: #6E585C;
+    --latar-menu: rgba(255, 255, 255, 0.25);
+    --warna-menu-aktif: #FAF5F0;
+    --bayangan-foto: 8px 10px 20px rgba(0, 0, 0, 0.18);
+}
+
+body {
+    font-family: "Instrument Serif", serif;
+    background-color: var(--pink-muda);
+    color: var(--cokelat-tua);
+}
+
+.cover {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px 32px 40px;
+    background-color: var(--pink-muda);
+}
+
+
+.navbar {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: var(--pink-logo);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+}
+
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.menu a {
+    display: block;
+    padding: 6px 22px;
+    border: 1px solid var(--garis-menu);
+    border-radius: 999px;
+    color: var(--warna-menu);
+    background-color: var(--latar-menu);
+    text-decoration: none;
+    font-family: "Lora", serif;
+    font-size: 11.52px;
+    line-height: normal;
+    letter-spacing: 0.8px;
+    transition: 0.2s;
+}
+
+
+.menu a:hover {
+    background-color: var(--warna-menu);
+    color: var(--warna-menu-aktif);
+    transform: translateY(-1px);
+}
+
+
+.main {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    gap: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 10px 0 0;
+}
+
+.content {
+    width: 490px;
+}
+
+.title {
+    font-size: 140px;
+    font-weight: 400;
+    text-transform: uppercase;
+    line-height: 0.95;
+    margin-bottom: 28px;
+}
+
+.tagline {
+    font-size: 28px;
+    margin-bottom: 36px;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 400;
+    margin-bottom: 20px;
+}
+
+.mood-box {
+    display: inline-flex;
+    gap: 18px;
+    padding: 18px 24px;
+    background-color: var(--putih);
+    border-radius: 100px;
+}
+
+.mood {
+    width: 80px;
+    height: 80px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: none;
+    overflow: hidden;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.mood img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.mood:hover {
+    transform: translateY(-6px) scale(1.05);
+}
+
+.visual {
+    width: 370px;
+    height: 475px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.foto {
+    position: absolute;
+    object-fit: cover;
+    border-radius: 24px;
+    box-shadow: var(--bayangan-foto);
+}
+
+
+.foto-1 {
+    width: 225px;
+    height: 292px;
+    top: 95px;
+    left: 130px;
+}
+
+
+.foto-2 {
+    width: 120px;
+    height: 160px;
+    top: 40px;
+    left: 0;
+}
+
+.foto-3 {
+    width: 115px;
+    height: 150px;
+    top: 0;
+    right: 0;
+}
+
+.foto-4 {
+    width: 115px;
+    height: 150px;
+    top: 325px;
+    left: 40px;
+}
+
+.mood img {
+    transform: scale(1.4);
+}
+.mood-sedih img {
+    transform: scale(1.9, 1.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mood, .menu a { transition: none; }
+    .mood:hover { transform: none; }
+}
+
+@media (max-width: 900px) {
+    .main {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .content {
+        width: 100%;
+    }
+
+    .title {
+        font-size: min(140px, 24vw);
+    }
+}
+
+@media (max-width: 480px) {
+    .cover {
+        padding: 20px 16px 40px;
+    }
+
+    .title {
+        margin-bottom: 20px;
+    }
+
+    .tagline {
+        font-size: 22px;
+        margin-bottom: 28px;
+    }
+
+    .section-title {
+        font-size: 26px;
+        margin-bottom: 16px;
+    }
+
+    .mood-box {
+        gap: 12px;
+        padding: 14px 18px;
+    }
+
+    .mood {
+        width: 58px;
+        height: 58px;
+    }
+
+    .visual {
+        width: 290px;
+        height: 372px;
+    }
+
+    .foto {
+        border-radius: 18px;
+    }
+
+    .foto-1 {
+        width: 176px;
+        height: 229px;
+        top: 74px;
+        left: 102px;
+    }
+
+    .foto-2 {
+        width: 94px;
+        height: 125px;
+        top: 31px;
+    }
+
+    .foto-3 {
+        width: 90px;
+        height: 118px;
+    }
+
+    .foto-4 {
+        width: 90px;
+        height: 118px;
+        top: 255px;
+        left: 31px;
+    }
+}

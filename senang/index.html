@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Picker</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@400;600&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header class="navbar">
+      <a href="#" class="nav-logo">
+        <img src="images/apple-logo.png" alt="Logo">
+      </a>
+
+      <nav class="nav-links">
+        <a href="#about" class="nav-pill">ABOUT</a>
+        <a href="#guide" class="nav-pill">GUIDE</a>
+        <a href="#contact" class="nav-pill">CONTACT</a>
+        <a href="#feedback" class="nav-pill">FEEDBACK</a>
+      </nav>
+    </header>
+    
+    <section class="movie-result">
+      <h2 class="section-title">here's ur movie...</h2>
+
+      <div class="ticket-main">
+        <svg class="ticket-bg" viewBox="0 0 900 260" preserveAspectRatio="none">
+          <path d="M 35, 2 L 580,2 A 14,14 0 0,0 608, 2 L 865, 2 A 33,33 0 0,0 898,35 L 898,225 A 33,33 0 0,0 865,258 L 608,258 A 14,14 0 0,0 580,258 L 35,258 A 33,33 0 0,0 2,225 L 2,35 A 33,33 0 0,0 35, 2 Z"
+          fill="#FAF5F0" stroke="#B68A93" stroke-width="1.5"/>
+        </svg>
+
+        <div class="ticket-main-content">
+          <div class="ticket-left">
+            <img id="main-poster" src="images/paddington-poster.jpe"
+            alt="Poster Film" class="main-poster">
+
+            <div class="movie-details">
+              <h3 id="main-title">Paddington</h3>
+              <p id="main-synopsis">
+                <strong style="text-decoration: underline;">Paddington</strong> berkisah tentang seekor beruang cerdas dan sopan asal hutan Peru yang pergi ke London untuk mencari rumah baru. Di sana, ia tersesat di Stasiun Paddington sebelum akhirnya ditampung oleh keluarga Brown yang hangat.
+              </p>
+            </div>
+          </div>
+
+          <div class="ticket-divider"></div>
+
+          <div class="ticket-right">
+            <span class="watch-label">watch on:</span>
+            <div id="platform-icons" class="platform-list">
+              <img src="images/primevideo-logo.jpe" alt="Prime Video" class="platform-img">
+              <img src="images/netflix-logo.jpe" alt="Netflix" class="platform-img">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="movie-cards-grid">
+
+        <div class="mini-ticket-card active">
+          <svg class="mini-ticket" viewBox="0 0 210 315" preserveAspectRatio="none">
+            <path d="M 24,2 L 186,2 A 22,22 0 0,0 208,24 L 208,291 A 22,22 0 0,0 186,313 L 24,313 A 22,22 0 0,0 2,291 L 2,24 A 22,22 0 0,0 24,2 Z" 
+                  fill="#FAF5F0" stroke="#B68A93" stroke-width="1.5"/>
+          </svg>
+          <div class="mini-card-content">
+            <img src="images/abouttime-poster.jpe" alt="About Time">
+            <h4>About Time</h4>
+            <span>-2013-</span>
+          </div>
+        </div>
+
+        <div class="mini-ticket-card active">
+          <svg class="mini-ticket" viewBox="0 0 210 315" preserveAspectRatio="none">
+            <path d="M 24,2 L 186,2 A 22,22 0 0,0 208,24 L 208,291 A 22,22 0 0,0 186,313 L 24,313 A 22,22 0 0,0 2,291 L 2,24 A 22,22 0 0,0 24,2 Z" 
+                  fill="#FAF5F0" stroke="#B68A93" stroke-width="1.5"/>
+          </svg>
+          <div class="mini-card-content">
+            <img src="images/coco-poster.jpe" alt="Coco">
+            <h4>Coco</h4>
+            <span>-2017-</span>
+          </div>
+        </div>
+        
+        <div class="mini-ticket-card active">
+          <svg class="mini-ticket" viewBox="0 0 210 315" preserveAspectRatio="none">
+            <path d="M 24,2 L 186,2 A 22,22 0 0,0 208,24 L 208,291 A 22,22 0 0,0 186,313 L 24,313 A 22,22 0 0,0 2,291 L 2,24 A 22,22 0 0,0 24,2 Z" 
+                  fill="#FAF5F0" stroke="#B68A93" stroke-width="1.5"/>
+          </svg>
+          <div class="mini-card-content">
+            <img src="images/wonder-poster.jpe" alt="Wonder">
+            <h4>Wonder</h4>
+            <span>-2017-</span>
+          </div>
+        </div>
+
+        <div class="mini-ticket-card active">
+          <svg class="mini-ticket" viewBox="0 0 210 315" preserveAspectRatio="none">
+            <path d="M 24,2 L 186,2 A 22,22 0 0,0 208,24 L 208,291 A 22,22 0 0,0 186,313 L 24,313 A 22,22 0 0,0 2,291 L 2,24 A 22,22 0 0,0 24,2 Z" 
+                  fill="#FAF5F0" stroke="#B68A93" stroke-width="1.5"/>
+          </svg>
+          <div class="mini-card-content">
+            <img src="images/greenbook-poster.jpe" alt="Green Book">
+            <h4>Green Book</h4>
+            <span>-2018-</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
