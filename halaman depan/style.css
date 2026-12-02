@@ -1,11 +1,15 @@
+/* =========================
+    HALAMAN DEPAN - MOVIE PICKER
+========================= */
 
+/* Mengatur semua elemen */
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-
+/* Warna utama website */
 :root {
     --pink-muda: #F4E4E8;
     --cokelat-tua: #3B282C;
@@ -24,6 +28,9 @@ body {
     color: var(--cokelat-tua);
 }
 
+/* =========================
+    COVER
+========================= */
 .cover {
     width: 100%;
     min-height: 100vh;
@@ -31,7 +38,10 @@ body {
     background-color: var(--pink-muda);
 }
 
-
+/* =========================
+    NAVBAR
+    (ukuran dan posisi sama persis dengan halaman teman)
+========================= */
 .navbar {
     width: 100%;
     max-width: 900px;
@@ -41,7 +51,7 @@ body {
     align-items: center;
 }
 
-
+/* Logo apel */
 .logo {
     width: 42px;
     height: 42px;
@@ -60,7 +70,7 @@ body {
     object-fit: contain;
 }
 
-
+/* Menu */
 .menu {
     display: flex;
     align-items: center;
@@ -84,14 +94,16 @@ body {
     transition: 0.2s;
 }
 
-
+/* Efek ketika mouse diarahkan */
 .menu a:hover {
     background-color: var(--warna-menu);
     color: var(--warna-menu-aktif);
     transform: translateY(-1px);
 }
 
-
+/* =========================
+    ISI UTAMA
+========================= */
 .main {
     width: 100%;
     max-width: 900px;
@@ -103,10 +115,12 @@ body {
     padding: 10px 0 0;
 }
 
+/* Bagian kiri */
 .content {
     width: 490px;
 }
 
+/* Judul besar */
 .title {
     font-size: 140px;
     font-weight: 400;
@@ -115,17 +129,22 @@ body {
     margin-bottom: 28px;
 }
 
+/* Tulisan di bawah judul */
 .tagline {
     font-size: 28px;
     margin-bottom: 36px;
 }
 
+/* Judul "pick your mood" */
 .section-title {
     font-size: 32px;
     font-weight: 400;
     margin-bottom: 20px;
 }
 
+/* =========================
+    PILIHAN MOOD
+========================= */
 .mood-box {
     display: inline-flex;
     gap: 18px;
@@ -152,10 +171,14 @@ body {
     object-fit: cover;
 }
 
+/* Efek ketika emoji diarahkan mouse */
 .mood:hover {
     transform: translateY(-6px) scale(1.05);
 }
 
+/* =========================
+    KOLASE GAMBAR
+========================= */
 .visual {
     width: 370px;
     height: 475px;
@@ -170,7 +193,7 @@ body {
     box-shadow: var(--bayangan-foto);
 }
 
-
+/* Foto besar di tengah */
 .foto-1 {
     width: 225px;
     height: 292px;
@@ -178,7 +201,7 @@ body {
     left: 130px;
 }
 
-
+/* Foto kecil kiri atas */
 .foto-2 {
     width: 120px;
     height: 160px;
@@ -186,6 +209,7 @@ body {
     left: 0;
 }
 
+/* Foto kanan atas */
 .foto-3 {
     width: 115px;
     height: 150px;
@@ -193,6 +217,7 @@ body {
     right: 0;
 }
 
+/* Foto kiri bawah */
 .foto-4 {
     width: 115px;
     height: 150px;
@@ -200,6 +225,7 @@ body {
     left: 40px;
 }
 
+/* Memperbesar gambar agar pinggiran hitam/putih tidak terlihat */
 .mood img {
     transform: scale(1.4);
 }
@@ -207,11 +233,17 @@ body {
     transform: scale(1.9, 1.35);
 }
 
+/* Mengurangi gerakan jika pengaturan perangkat memintanya */
 @media (prefers-reduced-motion: reduce) {
     .mood, .menu a { transition: none; }
     .mood:hover { transform: none; }
 }
 
+/* =========================
+    TAMPILAN LAYAR KECIL (TABLET & HP)
+========================= */
+
+/* Layar di bawah 900px: isi disusun ke bawah */
 @media (max-width: 900px) {
     .main {
         flex-direction: column;
@@ -223,11 +255,13 @@ body {
         width: 100%;
     }
 
+    /* Ukuran judul mengikuti lebar layar */
     .title {
         font-size: min(140px, 24vw);
     }
 }
 
+/* Layar HP */
 @media (max-width: 480px) {
     .cover {
         padding: 20px 16px 40px;
@@ -247,6 +281,7 @@ body {
         margin-bottom: 16px;
     }
 
+    /* Kotak mood dan emoji diperkecil agar muat */
     .mood-box {
         gap: 12px;
         padding: 14px 18px;
@@ -257,6 +292,7 @@ body {
         height: 58px;
     }
 
+    /* Kolase gambar diperkecil */
     .visual {
         width: 290px;
         height: 372px;
