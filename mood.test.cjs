@@ -1,4 +1,3 @@
-// Pengujian: semua emoji membuka halaman hasil yang sama dengan membawa nama mood.
 const { test } = require("node:test");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
